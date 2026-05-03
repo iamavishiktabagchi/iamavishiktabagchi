@@ -4,12 +4,12 @@
 ##  ~Machine Learning and Computer Vision Enthusiast✨
 
 ### About Me:
-<p>🎓undergraduate student, pursuing BE in Chemical Engineering , Jadavpur University</p>
+<p>🎓Undergraduate student, pursuing BE in Chemical Engineering , Jadavpur University</p>
 <p>💻Interested in coding, building real life solutions and projects. Want to dive deeper into prospects of AI,ML and web development</p>
 <p>🎯Interested in exloring how to apply ML in chemical technology for betterment.</p>
 <p>🎨Design team member @IEEE Jadavpur University Student Branch,AstroSciClub Jadavpur University, Maths Society Jadavpur University.</p>
 <p>👩‍🔬Upcoming Research Intern @IIT Kharagpur</p>
-<p>🚀Exploring , constantly learning new gen solutions , growing.</p>
+<p>🚀Exploring , constantly learning and building innovative solutions, growing.</p>
 <p>📃DSA Practise @Leetcode</p>
 
 

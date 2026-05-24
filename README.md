@@ -1,7 +1,7 @@
 
 #  Avishikta Bagchi👩‍💻
 
-##  ~Machine Learning and Computer Vision Enthusiast✨
+##  ~Machine Learning and Computer Vision Enthusiast!
 
 ### About Me:
 <p>🎓Undergraduate student, pursuing BE in Chemical Engineering , Jadavpur University</p>
@@ -25,9 +25,9 @@
 while all the projects are there in the repository , I would like to mention the special ones:
 ### Sign Language Detection👈💻
 #### 🚀Building a sign language detect app using Machine Learning and computer vision.
-<p> Detects hand, face, body landmarks using mediapipe and opencv,✋☝.</p>
-<p> Model is trained and predicted by scikit learn , random forest classifier🔃.</p>
-<p> Output is generated with nearly 98% accuracy✔.</p>
+<p> Detects hand, face, body landmarks using mediapipe and opencv.</p>
+<p> Model is trained and predicted by scikit learn , random forest classifier.</p>
+<p> Output is generated with nearly 98% accuracy.</p>
 
 ### Crop Recommendation 🌾💻
 #### Built a ML based model to predict crop recommendation on a particular place and soil, based on soil health card.
